@@ -1,4 +1,4 @@
-# grafik-pacman
+# grafik-inky-pacman
 
 Animasi karakter **Inky** (hantu biru dari Pac-Man) menggunakan **Visual Basic 6.0** (`Me.Line` & `Timer`).
 
