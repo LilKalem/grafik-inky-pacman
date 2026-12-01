@@ -6,8 +6,6 @@ Animasi karakter **Inky** (hantu biru dari Pac-Man) menggunakan **Visual Basic 6
 
 ![Preview Animasi Inky](preview.gif)
 
-> Video rekaman lengkap di VB6 IDE tersedia pada [`Output.mp4`](Output.mp4).
-
 ## Fitur Animasi
 
 - Menggambar karakter **Inky** secara prosedural dengan koordinat `Me.Line (x1, y1)-(x2, y2), RGB(...), BF`.
